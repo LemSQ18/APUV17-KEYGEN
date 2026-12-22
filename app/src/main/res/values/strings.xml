@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutopotsV17 KeyGenerator</string>
+    <string name="label_hwid">Enter Client Hardware ID (HWID):</string>
+    <string name="hint_hwid">Paste HWID here</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_generate">Generate License Key</string>
+    <string name="label_generated_key">Generated License Key</string>
+    <string name="hint_key">APU17-XXXX-XXXX</string>
+    <string name="action_copy">Copy License Key</string>
+    <string name="footer_parity">Exact 1:1 port · Offline · APU17-XXXX-XXXX</string>
+</resources>
